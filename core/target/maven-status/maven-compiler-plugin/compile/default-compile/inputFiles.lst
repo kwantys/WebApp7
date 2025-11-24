@@ -1,0 +1,11 @@
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\domain\Book.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\port\CatalogRepositoryPort.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\service\BusinessRuleException.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\service\CatalogService.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\service\NotFoundException.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\domain\Page.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\service\CommentService.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\domain\Comment.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\domain\PageRequest.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\service\ValidationException.java
+C:\tmp\guestbook-lab7\core\src\main\java\com\guestbook\core\port\CommentRepositoryPort.java

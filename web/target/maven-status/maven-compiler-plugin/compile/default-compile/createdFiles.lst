@@ -1,0 +1,7 @@
+com\guestbook\service\MailService.class
+com\guestbook\config\FreeMarkerWebConfig.class
+com\guestbook\service\EmailTemplateProcessor.class
+com\guestbook\config\EmailFreemarkerConfig.class
+com\guestbook\GuestbookApplication.class
+com\guestbook\controller\BookController.class
+com\guestbook\controller\HomeController.class

@@ -1,0 +1,12 @@
+com\guestbook\core\domain\Page.class
+com\guestbook\core\port\CatalogRepositoryPort.class
+com\guestbook\core\service\CatalogService.class
+com\guestbook\core\port\CommentRepositoryPort.class
+com\guestbook\core\service\NotFoundException.class
+com\guestbook\core\domain\PageRequest.class
+com\guestbook\core\service\CommentService.class
+com\guestbook\core\domain\PageRequest$SortDirection.class
+com\guestbook\core\domain\Book.class
+com\guestbook\core\service\BusinessRuleException.class
+com\guestbook\core\domain\Comment.class
+com\guestbook\core\service\ValidationException.class

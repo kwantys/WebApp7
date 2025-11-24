@@ -1,0 +1,66 @@
+# Spring Boot Application Configuration - Lab 7
+
+spring:
+  application:
+    name: guestbook-freemarker
+  
+  # DataSource configuration for H2
+  datasource:
+    url: jdbc:h2:file:./data/guestbook;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  
+  # H2 Console
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  # FreeMarker configuration
+  freemarker:
+    template-loader-path: classpath:/templates/
+    charset: UTF-8
+    cache: false
+    suffix: .ftl
+    content-type: text/html
+    check-template-location: true
+    settings:
+      api_builtin_enabled: true
+  
+  # Mail configuration (Gmail SMTP)
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: alextestlab7@gmail.com
+    password: zvmfswvkstjmxora
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+    default-encoding: UTF-8
+
+# Server configuration
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+# Logging
+logging:
+  level:
+    root: INFO
+    com.guestbook: DEBUG
+    org.springframework.mail: DEBUG
+  file:
+    name: logs/guestbook.log
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+# Custom properties
+mail:
+  recipient: alextestlab7@gmail.com
+  from: bookapp@erlkonig.sumdu.edu.ua

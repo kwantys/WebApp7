@@ -1,0 +1,452 @@
+2025-11-24 22:03:02 [main] INFO  com.guestbook.GuestbookApplication - Starting GuestbookApplication using Java 25.0.1 with PID 24352 (C:\tmp\guestbook-lab7\web\target\classes started by lowel in C:\tmp\guestbook-lab7\web)
+2025-11-24 22:03:02 [main] DEBUG com.guestbook.GuestbookApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-24 22:03:02 [main] INFO  com.guestbook.GuestbookApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-24 22:03:03 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-24 22:03:03 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-24 22:03:03 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-24 22:03:03 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-24 22:03:03 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 980 ms
+2025-11-24 22:03:03 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-24 22:03:08 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/guestbook user=SA
+2025-11-24 22:03:08 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-24 22:03:08 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/guestbook'
+2025-11-24 22:03:08 [main] INFO  c.g.p.r.JdbcCatalogRepository - Books table initialized
+2025-11-24 22:03:08 [main] INFO  c.g.p.r.JdbcCatalogRepository - JdbcCatalogRepository initialized
+2025-11-24 22:03:08 [main] INFO  c.g.core.service.CatalogService - CatalogService initialized
+2025-11-24 22:03:09 [main] INFO  c.g.p.r.JdbcCommentRepository - Comments table initialized
+2025-11-24 22:03:09 [main] INFO  c.g.p.r.JdbcCommentRepository - JdbcCommentRepository initialized
+2025-11-24 22:03:09 [main] INFO  c.g.core.service.CommentService - CommentService initialized
+2025-11-24 22:03:09 [main] INFO  c.g.service.EmailTemplateProcessor - EmailTemplateProcessor initialized with email template configuration
+2025-11-24 22:03:09 [main] INFO  com.guestbook.service.MailService - MailService initialized
+2025-11-24 22:03:09 [main] INFO  c.g.controller.BookController - BookController initialized with MailService
+2025-11-24 22:03:09 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-11-24 22:03:09 [main] INFO  com.guestbook.GuestbookApplication - Started GuestbookApplication in 7.351 seconds (process running for 7.642)
+2025-11-24 22:03:09 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-24 22:03:09 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-24 22:03:09 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-24 22:03:09 [http-nio-8080-exec-1] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:03:09 [http-nio-8080-exec-1] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:03:09 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Rendering books list: 0 books on page 1/0
+2025-11-24 22:03:12 [http-nio-8080-exec-5] DEBUG c.g.controller.BookController - GET /books/add - showing add form
+2025-11-24 22:03:34 [http-nio-8080-exec-9] DEBUG c.g.controller.BookController - POST /books/add - title='Кобзар'
+2025-11-24 22:03:34 [http-nio-8080-exec-9] DEBUG c.g.p.r.JdbcCatalogRepository - Book saved with id: 1
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  c.g.core.service.CatalogService - New book added: id=1, title='Кобзар'
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  c.g.controller.BookController - Book added: id=1, title='Кобзар'
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  com.guestbook.service.MailService - === Starting email send process ===
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  com.guestbook.service.MailService - Book: 'Кобзар'
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  com.guestbook.service.MailService - Recipient: alextestlab7@gmail.com
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  com.guestbook.service.MailService - From: bookapp@erlkonig.sumdu.edu.ua
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  com.guestbook.service.MailService - Model prepared: {year=1840, added=2025-11-24 22:03, author=Шевченко, title=Кобзар}
+2025-11-24 22:03:34 [http-nio-8080-exec-9] DEBUG c.g.service.EmailTemplateProcessor - Processing template: new_book.ftl
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR c.g.service.EmailTemplateProcessor - Cannot render template: new_book.ftl
+freemarker.core.NonNumericalException: Can't convert this string to number: "1 840"
+The blamed expression:
+==> year?number  [in template "new_book.ftl" at line 84, column 48]
+
+----
+FTL stack trace ("~" means nesting-related):
+	- Failed at: #if year?? && year?number < 2000  [in template "new_book.ftl" at line 84, column 33]
+----
+	at freemarker.core.NonNumericalException.newMalformedNumberException(NonNumericalException.java:70)
+	at freemarker.core.BuiltInsForStringsMisc$numberBI.calculateResult(BuiltInsForStringsMisc.java:138)
+	at freemarker.core.BuiltInForString._eval(BuiltInForString.java:29)
+	at freemarker.core.Expression.eval(Expression.java:101)
+	at freemarker.core.EvalUtil.compare(EvalUtil.java:113)
+	at freemarker.core.ComparisonExpression.evalToBoolean(ComparisonExpression.java:78)
+	at freemarker.core.AndExpression.evalToBoolean(AndExpression.java:36)
+	at freemarker.core.ConditionalBlock.accept(ConditionalBlock.java:48)
+	at freemarker.core.Environment.visit(Environment.java:335)
+	at freemarker.core.Environment.visit(Environment.java:341)
+	at freemarker.core.Environment.process(Environment.java:314)
+	at freemarker.template.Template.process(Template.java:383)
+	at com.guestbook.service.EmailTemplateProcessor.process(EmailTemplateProcessor.java:42)
+	at com.guestbook.service.MailService.sendNewBookEmail(MailService.java:71)
+	at com.guestbook.controller.BookController.addBook(BookController.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService - === ✗✗✗ Email sending FAILED ===
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService - Error details: Cannot render template new_book.ftl
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService - Stack trace:
+java.lang.RuntimeException: Cannot render template new_book.ftl
+	at com.guestbook.service.EmailTemplateProcessor.process(EmailTemplateProcessor.java:51)
+	at com.guestbook.service.MailService.sendNewBookEmail(MailService.java:71)
+	at com.guestbook.controller.BookController.addBook(BookController.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: freemarker.core.NonNumericalException: Can't convert this string to number: "1 840"
+The blamed expression:
+==> year?number  [in template "new_book.ftl" at line 84, column 48]
+
+----
+FTL stack trace ("~" means nesting-related):
+	- Failed at: #if year?? && year?number < 2000  [in template "new_book.ftl" at line 84, column 33]
+----
+	at freemarker.core.NonNumericalException.newMalformedNumberException(NonNumericalException.java:70)
+	at freemarker.core.BuiltInsForStringsMisc$numberBI.calculateResult(BuiltInsForStringsMisc.java:138)
+	at freemarker.core.BuiltInForString._eval(BuiltInForString.java:29)
+	at freemarker.core.Expression.eval(Expression.java:101)
+	at freemarker.core.EvalUtil.compare(EvalUtil.java:113)
+	at freemarker.core.ComparisonExpression.evalToBoolean(ComparisonExpression.java:78)
+	at freemarker.core.AndExpression.evalToBoolean(AndExpression.java:36)
+	at freemarker.core.ConditionalBlock.accept(ConditionalBlock.java:48)
+	at freemarker.core.Environment.visit(Environment.java:335)
+	at freemarker.core.Environment.visit(Environment.java:341)
+	at freemarker.core.Environment.process(Environment.java:314)
+	at freemarker.template.Template.process(Template.java:383)
+	at com.guestbook.service.EmailTemplateProcessor.process(EmailTemplateProcessor.java:42)
+	... 50 common frames omitted
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService - Check your SMTP configuration:
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService -   - App Password correct?
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService -   - Internet connection working?
+2025-11-24 22:03:34 [http-nio-8080-exec-9] ERROR com.guestbook.service.MailService -   - Firewall not blocking port 587?
+2025-11-24 22:03:34 [http-nio-8080-exec-9] INFO  c.g.controller.BookController - Email notification sent for book: 'Кобзар'
+2025-11-24 22:03:34 [http-nio-8080-exec-10] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:03:34 [http-nio-8080-exec-10] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:03:34 [http-nio-8080-exec-10] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:04:44 [http-nio-8080-exec-4] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:04:44 [http-nio-8080-exec-4] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:04:44 [http-nio-8080-exec-4] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:04:44 [http-nio-8080-exec-4] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=0
+2025-11-24 22:04:49 [http-nio-8080-exec-6] DEBUG c.g.controller.BookController - POST /books/1/comments - author='Ростислав'
+2025-11-24 22:04:49 [http-nio-8080-exec-6] DEBUG c.g.p.r.JdbcCommentRepository - Comment saved with id: 1
+2025-11-24 22:04:49 [http-nio-8080-exec-6] INFO  c.g.core.service.CommentService - New comment added: id=1, bookId=1
+2025-11-24 22:04:49 [http-nio-8080-exec-6] INFO  c.g.controller.BookController - Comment added to book 1: author='Ростислав'
+2025-11-24 22:04:49 [http-nio-8080-exec-9] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:04:49 [http-nio-8080-exec-9] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:04:49 [http-nio-8080-exec-9] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:04:49 [http-nio-8080-exec-9] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=1
+2025-11-24 22:04:52 [http-nio-8080-exec-10] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:04:52 [http-nio-8080-exec-10] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:04:52 [http-nio-8080-exec-10] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:04:54 [http-nio-8080-exec-1] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:04:54 [http-nio-8080-exec-1] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:04:54 [http-nio-8080-exec-1] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:04:54 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=1
+2025-11-24 22:06:30 [http-nio-8080-exec-4] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:06:30 [http-nio-8080-exec-4] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:06:30 [http-nio-8080-exec-4] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:06:33 [http-nio-8080-exec-5] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:06:33 [http-nio-8080-exec-5] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:06:33 [http-nio-8080-exec-5] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:06:33 [http-nio-8080-exec-5] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=1
+2025-11-24 22:06:39 [http-nio-8080-exec-7] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:06:39 [http-nio-8080-exec-7] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:06:39 [http-nio-8080-exec-7] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:09:37 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-24 22:09:37 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-24 22:10:28 [main] INFO  com.guestbook.GuestbookApplication - Starting GuestbookApplication using Java 25.0.1 with PID 17812 (C:\tmp\guestbook-lab7\web\target\classes started by lowel in C:\tmp\guestbook-lab7\web)
+2025-11-24 22:10:28 [main] DEBUG com.guestbook.GuestbookApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-24 22:10:28 [main] INFO  com.guestbook.GuestbookApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-24 22:10:29 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-24 22:10:29 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-24 22:10:29 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-24 22:10:29 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-24 22:10:29 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 971 ms
+2025-11-24 22:10:29 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-24 22:10:34 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/guestbook user=SA
+2025-11-24 22:10:34 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-24 22:10:34 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/guestbook'
+2025-11-24 22:10:34 [main] INFO  c.g.p.r.JdbcCatalogRepository - Books table initialized
+2025-11-24 22:10:34 [main] INFO  c.g.p.r.JdbcCatalogRepository - JdbcCatalogRepository initialized
+2025-11-24 22:10:34 [main] INFO  c.g.core.service.CatalogService - CatalogService initialized
+2025-11-24 22:10:34 [main] INFO  c.g.p.r.JdbcCommentRepository - Comments table initialized
+2025-11-24 22:10:34 [main] INFO  c.g.p.r.JdbcCommentRepository - JdbcCommentRepository initialized
+2025-11-24 22:10:34 [main] INFO  c.g.core.service.CommentService - CommentService initialized
+2025-11-24 22:10:34 [main] INFO  c.g.service.EmailTemplateProcessor - EmailTemplateProcessor initialized with email template configuration
+2025-11-24 22:10:34 [main] INFO  com.guestbook.service.MailService - MailService initialized
+2025-11-24 22:10:34 [main] INFO  c.g.controller.BookController - BookController initialized with MailService
+2025-11-24 22:10:35 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-11-24 22:10:35 [main] INFO  com.guestbook.GuestbookApplication - Started GuestbookApplication in 7.396 seconds (process running for 7.682)
+2025-11-24 22:10:35 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-24 22:10:35 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-24 22:10:35 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-24 22:10:35 [http-nio-8080-exec-1] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:10:35 [http-nio-8080-exec-1] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:10:35 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:10:37 [http-nio-8080-exec-5] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:10:37 [http-nio-8080-exec-5] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:10:37 [http-nio-8080-exec-5] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:10:38 [http-nio-8080-exec-6] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:10:38 [http-nio-8080-exec-6] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:10:38 [http-nio-8080-exec-6] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:10:38 [http-nio-8080-exec-7] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:10:38 [http-nio-8080-exec-7] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:10:38 [http-nio-8080-exec-7] INFO  c.g.controller.BookController - Rendering books list: 1 books on page 1/1
+2025-11-24 22:10:42 [http-nio-8080-exec-8] DEBUG c.g.controller.BookController - GET /books/add - showing add form
+2025-11-24 22:10:57 [http-nio-8080-exec-4] DEBUG c.g.controller.BookController - POST /books/add - title='Книга1'
+2025-11-24 22:10:57 [http-nio-8080-exec-4] DEBUG c.g.p.r.JdbcCatalogRepository - Book saved with id: 2
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  c.g.core.service.CatalogService - New book added: id=2, title='Книга1'
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  c.g.controller.BookController - Book added: id=2, title='Книга1'
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - === Starting email send process ===
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - Book: 'Книга1'
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - Recipient: alextestlab7@gmail.com
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - From: bookapp@erlkonig.sumdu.edu.ua
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - Model prepared: {year=2005, added=2025-11-24 22:10, author=Автор1, title=Книга1}
+2025-11-24 22:10:57 [http-nio-8080-exec-4] DEBUG c.g.service.EmailTemplateProcessor - Processing template: new_book.ftl
+2025-11-24 22:10:57 [http-nio-8080-exec-4] DEBUG c.g.service.EmailTemplateProcessor - Template processed successfully, result length: 7282
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - ✓ HTML generated successfully, length: 7282
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - ✓ Email message prepared
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService -   To: alextestlab7@gmail.com
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService -   Subject: 📚 Нова книга в каталозі: Книга1
+2025-11-24 22:10:57 [http-nio-8080-exec-4] INFO  com.guestbook.service.MailService - Attempting to send email via SMTP...
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService - === ✗✗✗ Email sending FAILED ===
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService - Error details: Authentication failed
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService - Stack trace:
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:350)
+	at org.springframework.mail.javamail.JavaMailSender.send(JavaMailSender.java:101)
+	at com.guestbook.service.MailService.sendNewBookEmail(MailService.java:93)
+	at com.guestbook.controller.BookController.addBook(BookController.java:113)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 38308e7fff4ca-37cc6b48f13sm28186361fa.8 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865)
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769)
+	at jakarta.mail.Service.connect(Service.java:345)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480)
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399)
+	... 52 common frames omitted
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService - Check your SMTP configuration:
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService -   - App Password correct?
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService -   - Internet connection working?
+2025-11-24 22:11:04 [http-nio-8080-exec-4] ERROR com.guestbook.service.MailService -   - Firewall not blocking port 587?
+2025-11-24 22:11:04 [http-nio-8080-exec-4] INFO  c.g.controller.BookController - Email notification sent for book: 'Книга1'
+2025-11-24 22:11:04 [http-nio-8080-exec-2] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:11:04 [http-nio-8080-exec-2] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:11:04 [http-nio-8080-exec-2] INFO  c.g.controller.BookController - Rendering books list: 2 books on page 1/1
+2025-11-24 22:19:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-24 22:19:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-11-24 22:19:26 [main] INFO  com.guestbook.GuestbookApplication - Starting GuestbookApplication using Java 25.0.1 with PID 12044 (C:\tmp\guestbook-lab7\web\target\classes started by lowel in C:\tmp\guestbook-lab7\web)
+2025-11-24 22:19:26 [main] DEBUG com.guestbook.GuestbookApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-11-24 22:19:26 [main] INFO  com.guestbook.GuestbookApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-24 22:19:27 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-24 22:19:27 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-11-24 22:19:27 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-11-24 22:19:27 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-11-24 22:19:27 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 993 ms
+2025-11-24 22:19:27 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-24 22:19:32 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/guestbook user=SA
+2025-11-24 22:19:32 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-24 22:19:32 [main] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/guestbook'
+2025-11-24 22:19:32 [main] INFO  c.g.p.r.JdbcCatalogRepository - Books table initialized
+2025-11-24 22:19:32 [main] INFO  c.g.p.r.JdbcCatalogRepository - JdbcCatalogRepository initialized
+2025-11-24 22:19:32 [main] INFO  c.g.core.service.CatalogService - CatalogService initialized
+2025-11-24 22:19:32 [main] INFO  c.g.p.r.JdbcCommentRepository - Comments table initialized
+2025-11-24 22:19:32 [main] INFO  c.g.p.r.JdbcCommentRepository - JdbcCommentRepository initialized
+2025-11-24 22:19:32 [main] INFO  c.g.core.service.CommentService - CommentService initialized
+2025-11-24 22:19:32 [main] INFO  c.g.service.EmailTemplateProcessor - EmailTemplateProcessor initialized with email template configuration
+2025-11-24 22:19:32 [main] INFO  com.guestbook.service.MailService - MailService initialized
+2025-11-24 22:19:32 [main] INFO  c.g.controller.BookController - BookController initialized with MailService
+2025-11-24 22:19:32 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-11-24 22:19:32 [main] INFO  com.guestbook.GuestbookApplication - Started GuestbookApplication in 7.304 seconds (process running for 7.586)
+2025-11-24 22:19:41 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-24 22:19:41 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-11-24 22:19:41 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-11-24 22:19:41 [http-nio-8080-exec-1] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:19:41 [http-nio-8080-exec-1] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:19:41 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Rendering books list: 2 books on page 1/1
+2025-11-24 22:19:44 [http-nio-8080-exec-6] DEBUG c.g.controller.BookController - GET /books/add - showing add form
+2025-11-24 22:19:57 [http-nio-8080-exec-3] DEBUG c.g.controller.BookController - POST /books/add - title='Книга2'
+2025-11-24 22:19:57 [http-nio-8080-exec-3] DEBUG c.g.p.r.JdbcCatalogRepository - Book saved with id: 3
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  c.g.core.service.CatalogService - New book added: id=3, title='Книга2'
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  c.g.controller.BookController - Book added: id=3, title='Книга2'
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - === Starting email send process ===
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - Book: 'Книга2'
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - Recipient: alextestlab7@gmail.com
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - From: bookapp@erlkonig.sumdu.edu.ua
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - Model prepared: {year=1940, added=2025-11-24 22:19, author=Автор2, title=Книга2}
+2025-11-24 22:19:57 [http-nio-8080-exec-3] DEBUG c.g.service.EmailTemplateProcessor - Processing template: new_book.ftl
+2025-11-24 22:19:57 [http-nio-8080-exec-3] DEBUG c.g.service.EmailTemplateProcessor - Template processed successfully, result length: 8137
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - ✓ HTML generated successfully, length: 8137
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - ✓ Email message prepared
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService -   To: alextestlab7@gmail.com
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService -   Subject: 📚 Нова книга в каталозі: Книга2
+2025-11-24 22:19:57 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - Attempting to send email via SMTP...
+2025-11-24 22:20:09 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - === ✓✓✓ Email sent SUCCESSFULLY to: alextestlab7@gmail.com ===
+2025-11-24 22:20:09 [http-nio-8080-exec-3] INFO  com.guestbook.service.MailService - Please check your email inbox (and Spam folder)
+2025-11-24 22:20:09 [http-nio-8080-exec-3] INFO  c.g.controller.BookController - Email notification sent for book: 'Книга2'
+2025-11-24 22:20:09 [http-nio-8080-exec-2] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:20:09 [http-nio-8080-exec-2] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:20:09 [http-nio-8080-exec-2] INFO  c.g.controller.BookController - Rendering books list: 3 books on page 1/1
+2025-11-24 22:21:07 [http-nio-8080-exec-9] DEBUG c.g.controller.BookController - GET /books/add - showing add form
+2025-11-24 22:21:23 [http-nio-8080-exec-1] DEBUG c.g.controller.BookController - POST /books/add - title='Книга4'
+2025-11-24 22:21:23 [http-nio-8080-exec-1] DEBUG c.g.p.r.JdbcCatalogRepository - Book saved with id: 4
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  c.g.core.service.CatalogService - New book added: id=4, title='Книга4'
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Book added: id=4, title='Книга4'
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - === Starting email send process ===
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - Book: 'Книга4'
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - Recipient: alextestlab7@gmail.com
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - From: bookapp@erlkonig.sumdu.edu.ua
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - Model prepared: {year=2010, added=2025-11-24 22:21, author=Автор4, title=Книга4}
+2025-11-24 22:21:23 [http-nio-8080-exec-1] DEBUG c.g.service.EmailTemplateProcessor - Processing template: new_book.ftl
+2025-11-24 22:21:23 [http-nio-8080-exec-1] DEBUG c.g.service.EmailTemplateProcessor - Template processed successfully, result length: 7282
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - ✓ HTML generated successfully, length: 7282
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - ✓ Email message prepared
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService -   To: alextestlab7@gmail.com
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService -   Subject: 📚 Нова книга в каталозі: Книга4
+2025-11-24 22:21:23 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - Attempting to send email via SMTP...
+2025-11-24 22:21:37 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - === ✓✓✓ Email sent SUCCESSFULLY to: alextestlab7@gmail.com ===
+2025-11-24 22:21:37 [http-nio-8080-exec-1] INFO  com.guestbook.service.MailService - Please check your email inbox (and Spam folder)
+2025-11-24 22:21:37 [http-nio-8080-exec-1] INFO  c.g.controller.BookController - Email notification sent for book: 'Книга4'
+2025-11-24 22:21:37 [http-nio-8080-exec-4] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:21:37 [http-nio-8080-exec-4] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:21:37 [http-nio-8080-exec-4] INFO  c.g.controller.BookController - Rendering books list: 4 books on page 1/1
+2025-11-24 22:23:55 [http-nio-8080-exec-7] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:23:55 [http-nio-8080-exec-7] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:23:55 [http-nio-8080-exec-7] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:23:55 [http-nio-8080-exec-7] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=1
+2025-11-24 22:24:01 [http-nio-8080-exec-9] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:24:01 [http-nio-8080-exec-9] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:24:01 [http-nio-8080-exec-9] INFO  c.g.controller.BookController - Rendering books list: 4 books on page 1/1
+2025-11-24 22:24:27 [http-nio-8080-exec-6] DEBUG c.g.controller.BookController - GET /books/add - showing add form
+2025-11-24 22:24:51 [http-nio-8080-exec-7] DEBUG c.g.controller.BookController - GET /books - page=0, size=10, query='null'
+2025-11-24 22:24:51 [http-nio-8080-exec-7] DEBUG c.g.core.service.CatalogService - Searching books: query='null', page=0
+2025-11-24 22:24:51 [http-nio-8080-exec-7] INFO  c.g.controller.BookController - Rendering books list: 4 books on page 1/1
+2025-11-24 22:24:54 [http-nio-8080-exec-3] DEBUG c.g.controller.BookController - GET /books/1 - showing book details
+2025-11-24 22:24:54 [http-nio-8080-exec-3] DEBUG c.g.core.service.CatalogService - Getting book by id=1
+2025-11-24 22:24:54 [http-nio-8080-exec-3] DEBUG c.g.core.service.CommentService - Getting comments for book id=1
+2025-11-24 22:24:54 [http-nio-8080-exec-3] INFO  c.g.controller.BookController - Rendering book details: id=1, title='Кобзар', comments=1
+2025-11-24 22:29:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-11-24 22:29:33 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

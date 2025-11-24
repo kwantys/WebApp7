@@ -1,0 +1,2 @@
+com\guestbook\persistence\repository\JdbcCommentRepository.class
+com\guestbook\persistence\repository\JdbcCatalogRepository.class
